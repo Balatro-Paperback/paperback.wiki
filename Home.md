@@ -1,3 +1,3 @@
 Welcome to the paperback wiki!
 
-[Jokers](www.example.com)
+[Jokers](https://github.com/GitNether/paperback/wiki/Jokers)
