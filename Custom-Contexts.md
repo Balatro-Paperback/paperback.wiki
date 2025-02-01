@@ -20,7 +20,7 @@ context.paperback = {
 
 ### Cashing Out
 
-This context is used for effects that happen when the `Cash Out` button is pressed
+This context is used for effects that happen when the "Cash Out" button is pressed.
 
 ```lua
 context.paperback = {
