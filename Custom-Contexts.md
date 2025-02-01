@@ -4,7 +4,7 @@ Every context added by Paperback can be easily accessed through the `context` pa
 
 ### Entering Shop
 
-This context is used for effects right after entering the shop.
+This context is used for effects after entering the shop. Note that this happens after every item in the shop is created.
 
 ```lua
 context.paperback = {
@@ -17,6 +17,16 @@ context.paperback = {
 
 > [!TIP]
 > When adding items to the shop, use the corresponding `create_<item>` field to ensure that your item is not repeatedly added to the shop when loading the save file
+
+### Cashing Out
+
+This context is used for effects that happen when the `Cash Out` button is pressed
+
+```lua
+context.paperback = {
+   cashing_out = true
+}
+```
 
 ### Using Tag
 
