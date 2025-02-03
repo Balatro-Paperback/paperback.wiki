@@ -52,3 +52,13 @@ context.paperback = {
 
 > [!WARNING]
 > When using this, ensure that your own joker isn't the one being destroyed: `card ~= context.paperback.destroyed_joker`
+
+### Level Up Hand
+
+This context is used for effects after a hand's level has been increased.
+
+```lua
+context.paperback = {
+   level_up_hand = true
+}
+```
