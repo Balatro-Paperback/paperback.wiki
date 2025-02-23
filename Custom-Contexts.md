@@ -62,3 +62,19 @@ context.paperback = {
    level_up_hand = true
 }
 ```
+
+### Repetitions from playing card
+
+This context is used to collect repetitions from other playing cards
+
+```lua
+context.paperback = {
+   repetition_from_playing_card = true,
+   other_card = card, -- the card that would be retriggered if at least 1 repetition was returned
+   cardarea = card.area, -- the area where the card is
+   scoring_hand = context.scoring_hand, -- the scoring hand, if any
+}
+``` 
+
+> [!WARNING]
+> This is a W.I.P and currently only supports calculating repetitions from Enhancements
