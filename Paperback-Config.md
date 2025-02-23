@@ -19,6 +19,14 @@ paperback = {
 > [!NOTE]
 > `requires_crowns` and `requires_stars` automatically set `requires_custom_suits = true`
 
+## Jokers
+
+```lua
+paperback = {
+   ignores_the_world = true, -- Whether this joker ignores the effect applied by The World joker, used by Solemn Lament and B-Soda
+}
+```
+
 ## Back
 
 ```lua
