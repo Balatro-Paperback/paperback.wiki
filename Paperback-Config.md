@@ -16,7 +16,8 @@ paperback = {
 }
 ```
 
-> [!NOTE] > `requires_crowns` and `requires_stars` automatically set `requires_custom_suits = true`
+> [!NOTE]
+> `requires_crowns` and `requires_stars` automatically set `requires_custom_suits = true`
 
 ## Jokers
 
