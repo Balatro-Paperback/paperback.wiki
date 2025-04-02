@@ -23,6 +23,17 @@ context.paperback = {
 }
 ```
 
+### Tag Acquired
+
+This context is used for effects when a Tag is added.
+
+```lua
+context.paperback = {
+  tag_acquired = true,
+  tag = tag, -- Tag: the tag that was acquired
+}
+```
+
 ### Destroying Joker
 
 This context is used for effects after a joker is destroyed.
