@@ -35,6 +35,7 @@ context.paperback = {
 ```
 
 ### Destroying Non-Playing Card
+
 This context is used for effects after a card other than a playing card is destroyed.
 
 ```lua
@@ -109,19 +110,9 @@ context.paperback = {
 }
 ```
 
-### Nichola
-
-This context calculates after playing cards are done scoring, but before jokers trigger. This context comes with the usual during-scoring context values, like context.full_hand. Specifically used for Nichola.
-
-```lua
-context.paperback = {
-  nichola = true
-}
-```
-
 ### Before Joker Effects
 
-This context calculates before jokers trigger. Unlike context.paperback.nichola, this does not pass any info about the current played hand. Used for Journal.
+This context calculates after playing cards are done scoring, but before jokers trigger. This context comes with the usual during-scoring context values, like context.full_hand. Specifically used for Nichola and Journal
 
 ```lua
 context.paperback = {
@@ -132,6 +123,7 @@ context.paperback = {
 ### Sold E.G.O. Gift
 
 This context calculates to trigger an E.G.O. gift's sell effect (when you manually sell it or when the Corroded sticker force-sells it).
+
 ```lua
 context.paperback = {
   sold_ego_gift = card -- Card: the E.G.O. gift being sold
